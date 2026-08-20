@@ -33,5 +33,6 @@ scripts/outputs/
 # 
 
 
-# PGlite persisted test database
+# PGlite persisted test databases
 test-pgdata/
+test-pgdata-pglite/
