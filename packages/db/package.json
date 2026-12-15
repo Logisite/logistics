@@ -1,6 +1,7 @@
 {
   "name": "@logistics/db",
   "version": "0.1.0",
+  "description": "Drizzle schema, migrations and the PGlite test seam.",
   "private": true,
   "type": "module",
   "main": "./dist/index.js",

@@ -2,6 +2,7 @@
   "name": "logistics",
   "private": true,
   "version": "0.1.0",
+  "description": "Offline-first logistics platform: booking, dispatch, tracking and COD.",
   "type": "module",
   "engines": {
     "node": ">=24"

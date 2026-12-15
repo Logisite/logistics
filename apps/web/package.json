@@ -1,6 +1,7 @@
 {
   "name": "@logistics/web",
   "version": "0.1.0",
+  "description": "React client shell for the logistics platform.",
   "private": true,
   "type": "module",
   "scripts": {

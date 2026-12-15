@@ -1,6 +1,7 @@
 {
   "name": "@logistics/api",
   "version": "0.1.0",
+  "description": "Express API for the logistics platform.",
   "private": true,
   "type": "module",
   "main": "./dist/server.js",

@@ -1,6 +1,7 @@
 {
   "name": "@logistics/types",
   "version": "0.0.0",
+  "description": "Shared domain types for the platform.",
   "private": true,
   "type": "module",
   "main": "./dist/index.js",

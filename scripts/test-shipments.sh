@@ -11,10 +11,6 @@ cd "$(dirname "$(realpath "$0")")/.."
 export PGLITE_PORT=5434
 export DATABASE_URL="postgresql://postgres:postgres@127.0.0.1:5434/postgres"
 
-reset_db() {
-  (cd apps/api && ./node_modules/.bin/tsx scripts/reset-test-db.ts)
-}
-
 # Kill leftover shipments pglite-server from a previous failed run
 if [ -f .pglite-shipments.pid ]; then
   OLD_PID=$(cat .pglite-shipments.pid)

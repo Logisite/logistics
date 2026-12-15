@@ -1,5 +1,9 @@
 import { createRoot } from 'react-dom/client';
 import { App } from './app';
 
-const root = createRoot(document.getElementById('root') as HTMLElement);
-root.render(<App />);
+const container = document.getElementById('root');
+if (!container) {
+  throw new Error('Missing #root element');
+}
+
+createRoot(container).render(<App />);

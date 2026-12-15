@@ -40,3 +40,8 @@ run() {
   echo "--> $label: exit $status (${elapsed}s)" | tee -a "$log_file"
   return "$status"
 }
+
+# Reset the API test database schema. Run from the repo root.
+reset_db() {
+  (cd apps/api && ./node_modules/.bin/tsx scripts/reset-test-db.ts)
+}

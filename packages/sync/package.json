@@ -1,6 +1,7 @@
 {
   "name": "@logistics/sync",
   "version": "0.0.0",
+  "description": "Offline sync protocol contract.",
   "private": true,
   "type": "module",
   "main": "./dist/index.js",
