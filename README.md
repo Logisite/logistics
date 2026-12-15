@@ -12,6 +12,8 @@
   An offline-first logistics platform for booking, dispatch, tracking and cash on delivery.
 </p>
 
+> **Free edition.** This repository is the self-hosted, MIT-licensed build. The managed platform that operators subscribe to is a separate, closed product maintained outside this repository.
+
 Logistics is a modular monolith for courier operations. Senders book packages, dispatchers group them into runs, drivers deliver them on run-sheets that keep working in dead zones, and every device converges back to the server when it reconnects. Shipment state, field locks, pricing and cash reconciliation are enforced by the API, not by whichever client happens to be online.
 
 The same codebase serves one deployment per operator: a shared API, database and client, isolated by configuration.
