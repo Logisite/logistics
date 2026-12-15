@@ -5,6 +5,7 @@
   <a href="https://pnpm.io/"><img src="https://img.shields.io/badge/pnpm-11.24-F69220?logo=pnpm&logoColor=white" alt="pnpm 11.24"></a>
   <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript"></a>
   <a href="https://www.postgresql.org/"><img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white" alt="PostgreSQL"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT"></a>
 </p>
 
 <p align="center">
@@ -29,6 +30,7 @@ The same codebase serves one deployment per operator: a shared API, database and
 - [How it works](#how-it-works)
 - [Development](#development)
 - [Project resources](#project-resources)
+- [License](#license)
 
 ## Quick start
 
@@ -70,7 +72,7 @@ pnpm -F @logistics/web dev     # Vite on 5173
 - **Not a hosted multi-tenant service.** One deployment per operator, isolated by database and configuration. There is no shared control plane.
 - **Not a payment processor.** Cash on delivery is recorded, reconciled and settled. The platform does not charge cards or hold funds.
 - **Not a geocoding product.** Pricing uses named zones. Address lookup is a convenience, not a dependency.
-- **Not finished.** The ADRs describe decisions that are implemented and decisions that are planned. Read the status before assuming a module is complete.
+- **Not finished.** Modules land incrementally, and not every capability is complete. Check the module tests before assuming something is supported.
 
 ## Booking and dispatch
 
@@ -88,9 +90,8 @@ Each device keeps a monotonic sequence of local operations. The server accepts a
 
 ## Documentation
 
-- [`CONTEXT.md`](CONTEXT.md) defines the domain vocabulary. Use these terms in code, tests and issues.
-- [`docs/adr/`](docs/adr/) records architecture decisions, including the ones that were superseded.
 - `apps/api/openapi.json` is generated output. Do not edit it by hand.
+- `operators/README.md` covers the operator deployment model.
 
 ## Configuration
 
@@ -152,7 +153,9 @@ pnpm -F @logistics/db db:generate
 
 ## Project resources
 
-- [Domain vocabulary](CONTEXT.md)
-- [Architecture decisions](docs/adr/)
 - [Operator state](operators/README.md)
 - [Environment template](.env.example)
+
+## License
+
+MIT. See [LICENSE](LICENSE).

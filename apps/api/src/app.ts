@@ -61,9 +61,9 @@ const notFoundHandler: RequestHandler = (req, res) => {
 };
 
 /**
- * ADR 0016 §1: outside production, project every JSON response through the schema
- * its route declared. Zod strips undeclared keys, so a handler that spreads a
- * database row cannot leak a column it never promised.
+ * Outside production, project every JSON response through the schema its route
+ * declared. Zod strips undeclared keys, so a handler that spreads a database row
+ * cannot leak a column it never promised.
  *
  * On a schema mismatch the response is still sent — the drift is logged loudly
  * enough to fail CI, but breaking a live request over a contract bug would trade a

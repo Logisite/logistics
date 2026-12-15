@@ -11,7 +11,7 @@ import type { Db } from '../../shared/db.js';
 
 export type Currency = 'USD' | 'EUR' | 'GBP';
 
-// one functional currency per deployment, ADR 0004
+// one functional currency per deployment
 export const FUNCTIONAL_CURRENCY: Currency = getConfig().functionalCurrency;
 
 const RATE_SCALE_DIGITS = 8;

@@ -65,7 +65,7 @@ const isSuccess = (status: number) => status >= 200 && status < 300;
 
 /**
  * Declared response schemas keyed by `${METHOD} ${path}`, captured as routes are
- * registered. This is what lets ADR 0016 §1 project a live response through the
+ * registered. This is what lets the runtime project a live response through the
  * contract the route promised: without it the schema exists only in the generated
  * document, where nothing checks that a handler honours it.
  */

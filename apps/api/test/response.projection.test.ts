@@ -28,7 +28,7 @@ defineRoute({
   },
 });
 
-describe('response projection (ADR 0016 §1)', () => {
+describe('response projection', () => {
   let testDb: Awaited<ReturnType<typeof createTestDb>>;
   let db: Db;
   let app: ReturnType<typeof createApp>;
